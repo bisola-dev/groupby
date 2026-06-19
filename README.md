@@ -1,4 +1,4 @@
-The GROUP BY and HAVING demonstration project is ready in your current directory (/usr/local/var/www/Yctstaffrating 2/groupby).
+
 
 Files created:
 1. conn.php - Database connection with automatic table creation and sample data
